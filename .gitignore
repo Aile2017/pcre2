@@ -126,4 +126,14 @@ zig-cache/
 .devcontainer/
 .personal/
 
+# Local build directories (MSVC/CMake)
+build2/
+build_*/
+
+# CMake log files
+cmake_*.log
+
+# Claude Code
+.claude/
+
 # End

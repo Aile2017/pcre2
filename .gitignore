@@ -136,4 +136,7 @@ cmake_*.log
 # Claude Code
 .claude/
 
+# Copilot instructions (local build/release notes)
+.github/copilot-instructions.md
+
 # End
